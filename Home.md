@@ -1,1 +1,1 @@
-Welcome to the portofolio wiki!
+Welcome to the wiki!
